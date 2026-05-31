@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- SEO Meta Tags -->
+  <title>DEVALATHA P | Portfolio - Building Technology That Creates Impact</title>
+  <meta name="description" content="Professional portfolio of DEVALATHA P, B.E. Electronics and Computer Engineering student at Sona College of Technology. Passionate about software engineering, competitive programming, and smart technologies.">
+  <meta name="keywords" content="Devalatha P, Portfolio, Electronics and Computer Engineering, Sona College of Technology, Software Engineer, LeetCode, HackerRank, IoT, Embedded Systems, Web Development">
+  <meta name="author" content="DEVALATHA P">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="DEVALATHA P | Portfolio - Building Technology That Creates Impact">
+  <meta property="og:description" content="Exploring the intersection of hardware and software. View projects, coding milestones, and technical achievements.">
+  <meta property="og:type" content="website">
+  
+  <!-- Styling and Fonts -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress-container">
+    <div id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- 1. Custom Futuristic Loading Screen -->
+  <div id="loader-overlay" aria-hidden="true">
+    <div class="loader-container">
+      <!-- Animated SVG Vector Logo -->
+      <svg class="loader-logo-svg" viewBox="0 0 100 100">
+        <!-- Stylized high-tech D letter -->
+        <path d="M25,20 L55,20 C70,20 80,30 80,45 C80,60 70,70 55,70 L25,70 L25,20 Z M40,35 L40,55 L52,55 C60,55 65,50 65,45 C65,40 60,35 52,35 L40,35 Z" />
+      </svg>
+      <div class="loader-percentage" id="loader-percentage">0%</div>
+      <div class="loader-progress-track">
+        <div class="loader-progress-bar" id="loader-progress-bar"></div>
+      </div>
+      <div class="loader-subtitle">Initializing System</div>
+    </div>
+  </div>
+
+  <!-- Animated Glowing Ambient Mesh Background -->
+  <div class="ambient-glow-wrapper">
+    <div class="ambient-blob blob-purple"></div>
+    <div class="ambient-blob blob-cyan"></div>
+    <div class="ambient-blob blob-center"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <!-- 2. Fixed Navigation Header -->
+  <header class="nav-header">
+    <nav class="nav-container" aria-label="Main Navigation">
+      <a href="#hero" class="nav-logo" id="brand-logo">
+        <svg class="nav-logo-icon" viewBox="0 0 100 100">
+          <path d="M25,20 L55,20 C70,20 80,30 80,45 C80,60 70,70 55,70 L25,70 L25,20 Z" />
+        </svg>
+        DEVALATHA P
+      </a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="menu-btn" id="menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li class="nav-item active"><a href="#hero">Home</a></li>
+        <li class="nav-item"><a href="#about">About</a></li>
+        <li class="nav-item"><a href="#skills">Skills</a></li>
+        <li class="nav-item"><a href="#coding">Coding</a></li>
+        <li class="nav-item"><a href="#projects">Projects</a></li>
+        <li class="nav-item"><a href="#academics">Education</a></li>
+        <li><a href="#contact" class="nav-cta" id="nav-contact-btn"><i class="fa-regular fa-paper-plane"></i> Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section class="hero-wrapper" id="hero">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-status-badge">
+            <span class="status-dot"></span>
+            Open to Software & Embedded Roles
+          </div>
+          <h1 class="hero-headline">
+            <span class="grad-white">Building Technology</span>
+            <span class="grad-accent">That Creates Impact.</span>
+          </h1>
+          <p class="hero-subheadline">
+            <strong>Electronics and Computer Engineering</strong> student at Sona College of Technology. 
+            Blending hardware logic with modern software design to solve complex real-world challenges.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary" id="btn-explore-projects">
+              Explore Projects <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <!-- Mock CV download trigger -->
+            <a href="mailto:devalatha16@gmail.com?subject=Resume Request - Devalatha P" class="btn btn-secondary" id="btn-download-resume">
+              <i class="fa-regular fa-file-pdf"></i> Request Resume
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-visual reveal">
+          <div class="hero-graphics-container">
+            <div class="graphics-ring ring-outer"></div>
+            <div class="graphics-ring ring-mid"></div>
+            <div class="graphics-ring ring-inner"></div>
+            <div class="hero-central-avatar" style="padding: 0; overflow: hidden;">
+              <img src="assets/profile.jpg" alt="DEVALATHA P Profile Picture" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-scroll-indicator">
+        <span>Scroll Down</span>
+        <div class="mouse-icon">
+          <div class="mouse-wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: About Me -->
+    <section class="section" id="about">
+      <div class="section-title-wrapper reveal">
+        <span class="section-badge">Biography</span>
+        <h2 class="section-title">A Bit <span>About Me</span></h2>
+        <p class="section-subtitle">Discover my journey at the intersection of electrical hardware engineering and computer science.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Professional Portrait Card -->
+        <div class="glass-card reveal" id="about-photo-card" style="padding: 15px; text-align: center; z-index: 10;">
+          <div style="width: 100%; height: 350px; overflow: hidden; border-radius: var(--border-radius-sm); border: 1px solid var(--border-glass); margin-bottom: 15px; background-color: #030303;">
+            <img src="assets/profile.jpg" alt="DEVALATHA P Portrait" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <h4 style="font-family: var(--font-heading); font-size: 1.25rem; color: var(--text-primary); margin-bottom: 5px;">DEVALATHA P</h4>
+          <p style="font-size: 0.8rem; color: var(--secondary-accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 10px;">B.E. Electronics & Computer Eng.</p>
+          <div style="display: flex; justify-content: center; gap: 15px; margin-top: 15px; border-top: 1px solid var(--border-glass); padding-top: 15px;">
+            <a href="https://github.com/Devalatha1607" target="_blank" rel="noopener" style="color: var(--text-secondary); font-size: 1rem;" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://leetcode.com/u/Devalatha_P/" target="_blank" rel="noopener" style="color: var(--text-secondary); font-size: 1rem;" aria-label="LeetCode"><i class="fa-solid fa-code-merge"></i></a>
+            <a href="https://www.hackerrank.com/profile/devalatha16" target="_blank" rel="noopener" style="color: var(--text-secondary); font-size: 1rem;" aria-label="HackerRank"><i class="fa-brands fa-hackerrank"></i></a>
+          </div>
+        </div>
+
+        <div class="about-text-content glass-card reveal" id="about-card">
+          <h3>Fusing Hardware Logic with Software Intelligence</h3>
+          <p>
+            I am currently pursuing a <strong>B.E. in Electronics and Computer Engineering</strong> at 
+            <strong>Sona College of Technology</strong> (Graduating class of 2028). 
+            From the very start of my academic journey, I have been captivated by how software instructions breathe life into inert silicon gates.
+          </p>
+          <p>
+            This dual focus allows me to bridge the gap between abstract software applications and tangible electronic systems. Whether I am writing robust data structures, tuning predictive AI pipelines, or writing low-level firmware for microcontrollers, I aim to craft code that is clean, optimized, and impactful.
+          </p>
+          <p>
+            My career aspirations are centered on joining top-tier technology groups where I can apply my problem-solving skills, collaborate on large-scale architectures, and continuously push the boundaries of technical innovation.
+          </p>
+        </div>
+
+        <div class="glass-card reveal" id="timeline-card">
+          <h3 style="font-size: 1.3rem; margin-bottom: 20px; color: var(--text-primary);">Engineering Milestone Timeline</h3>
+          <div class="timeline-wrapper">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">2024</div>
+              <div class="timeline-title">Foundation & Hardware Logic</div>
+              <div class="timeline-desc">Admitted into B.E. Electronics & Computer Engineering. Immersed in programming paradigms, circuit designs, and academic research models.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">2025</div>
+              <div class="timeline-title">DSA & Problem-Solving Acceleration</div>
+              <div class="timeline-desc">Mastered complex Data Structures and Algorithms. Actively solved competitive programming problems. Acquired multiple industry-recognized credentials.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">2026</div>
+              <div class="timeline-title">System Integration & AI Modeling</div>
+              <div class="timeline-desc">Constructed cross-disciplinary products linking embedded IoT sensors with interactive web dashboards and edge artificial intelligence logic.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">2028</div>
+              <div class="timeline-title">Industrial Launch & Graduation</div>
+              <div class="timeline-desc">Stepping out as a future-ready, multidisciplinary engineer prepared to architect premium software products for top technological brands.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Skills Universe -->
+    <section class="section" id="skills">
+      <div class="section-title-wrapper reveal">
+        <span class="section-badge">Competencies</span>
+        <h2 class="section-title">The Skills <span>Universe</span></h2>
+        <p class="section-subtitle">A curated map of my technical proficiencies, classified across core software and electronics disciplines.</p>
+      </div>
+
+      <div class="skills-universe-grid">
+        <!-- Programming -->
+        <div class="glass-card skill-category-card reveal" id="skill-card-programming">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fa-solid fa-code"></i></div>
+            <h4 class="skill-category-title">Programming</h4>
+          </div>
+          <div class="skill-chips-container">
+            <span class="skill-chip">C</span>
+            <span class="skill-chip">C++</span>
+            <span class="skill-chip">Java</span>
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">ES6 JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Data Structures -->
+        <div class="glass-card skill-category-card reveal" id="skill-card-dsa">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fa-solid fa-sitemap"></i></div>
+            <h4 class="skill-category-title">Data Structures</h4>
+          </div>
+          <div class="skill-chips-container">
+            <span class="skill-chip">Arrays & Lists</span>
+            <span class="skill-chip">Stacks & Queues</span>
+            <span class="skill-chip">Trees</span>
+            <span class="skill-chip">Graphs</span>
+            <span class="skill-chip">Hashing</span>
+          </div>
+        </div>
+
+        <!-- Problem Solving -->
+        <div class="glass-card skill-category-card reveal" id="skill-card-solving">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fa-solid fa-brain"></i></div>
+            <h4 class="skill-category-title">Problem Solving</h4>
+          </div>
+          <div class="skill-chips-container">
+            <span class="skill-chip">Algorithms</span>
+            <span class="skill-chip">Dynamic Programming</span>
+            <span class="skill-chip">Recursion</span>
+            <span class="skill-chip">Complexity Analysis</span>
+            <span class="skill-chip">Analytical Thinking</span>
+          </div>
+        </div>
+
+        <!-- Web Technologies -->
+        <div class="glass-card skill-category-card reveal" id="skill-card-web">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fa-solid fa-globe"></i></div>
+            <h4 class="skill-category-title">Web Technologies</h4>
+          </div>
+          <div class="skill-chips-container">
+            <span class="skill-chip">HTML5</span>
+            <span class="skill-chip">CSS3</span>
+            <span class="skill-chip">Modern JavaScript</span>
+            <span class="skill-chip">Responsive Design</span>
+            <span class="skill-chip">Web APIs</span>
+          </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="glass-card skill-category-card reveal" id="skill-card-db">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fa-solid fa-database"></i></div>
+            <h4 class="skill-category-title">Databases</h4>
+          </div>
+          <div class="skill-chips-container">
+            <span class="skill-chip">SQL</span>
+            <span class="skill-chip">MySQL</span>
+            <span class="skill-chip">Relational Database Fundamentals</span>
+            <span class="skill-chip">Query Optimization</span>
+          </div>
+        </div>
+
+        <!-- Electronics -->
+        <div class="glass-card skill-category-card reveal" id="skill-card-electronics">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fa-solid fa-microchip"></i></div>
+            <h4 class="skill-category-title">Electronics</h4>
+          </div>
+          <div class="skill-chips-container">
+            <span class="skill-chip">Circuit Design</span>
+            <span class="skill-chip">Digital Electronics</span>
+            <span class="skill-chip">Signals & Systems</span>
+            <span class="skill-chip">VLSI Basics</span>
+          </div>
+        </div>
+
+        <!-- Embedded Systems -->
+        <div class="glass-card skill-category-card reveal" id="skill-card-embedded">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fa-solid fa-gamepad"></i></div>
+            <h4 class="skill-category-title">Embedded Systems</h4>
+          </div>
+          <div class="skill-chips-container">
+            <span class="skill-chip">Arduino</span>
+            <span class="skill-chip">ESP32</span>
+            <span class="skill-chip">Microcontrollers</span>
+            <span class="skill-chip">IoT Protocols</span>
+            <span class="skill-chip">Sensors & Actuators</span>
+          </div>
+        </div>
+
+        <!-- Data Analytics -->
+        <div class="glass-card skill-category-card reveal" id="skill-card-analytics">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fa-solid fa-chart-line"></i></div>
+            <h4 class="skill-category-title">Data Analytics</h4>
+          </div>
+          <div class="skill-chips-container">
+            <span class="skill-chip">Data Visualization</span>
+            <span class="skill-chip">Pandas</span>
+            <span class="skill-chip">NumPy</span>
+            <span class="skill-chip">Statistical Analysis</span>
+          </div>
+        </div>
+
+        <!-- AI Fundamentals -->
+        <div class="glass-card skill-category-card reveal" id="skill-card-ai">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fa-solid fa-robot"></i></div>
+            <h4 class="skill-category-title">AI Fundamentals</h4>
+          </div>
+          <div class="skill-chips-container">
+            <span class="skill-chip">Machine Learning Basics</span>
+            <span class="skill-chip">Neural Networks</span>
+            <span class="skill-chip">Python Scikit-Learn</span>
+            <span class="skill-chip">Model Evaluation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Coding Journey -->
+    <section class="section" id="coding">
+      <div class="section-title-wrapper reveal">
+        <span class="section-badge">Consistency</span>
+        <h2 class="section-title">Coding <span>Journey</span></h2>
+        <p class="section-subtitle">Exhibiting continuous analytical practice, algorithmic problem-solving milestones, and open-source commitments.</p>
+      </div>
+
+      <div class="coding-journey-wrapper">
+        <div class="coding-profiles-container reveal">
+          <!-- Leetcode -->
+          <a href="https://leetcode.com/u/Devalatha_P/" target="_blank" rel="noopener noreferrer" class="glass-card coding-profile-card" id="profile-leetcode">
+            <div class="profile-card-left">
+              <div class="profile-platform-logo platform-leetcode"><i class="fa-solid fa-code-merge"></i></div>
+              <div class="profile-detail-meta">
+                <h4 class="profile-meta-title">LeetCode</h4>
+                <p class="profile-meta-stats">Solved: 200+ Problems | Focus: Array, Graph, Linked List</p>
+              </div>
+            </div>
+            <div class="profile-card-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+          </a>
+
+          <!-- HackerRank -->
+          <a href="https://www.hackerrank.com/profile/devalatha16" target="_blank" rel="noopener noreferrer" class="glass-card coding-profile-card" id="profile-hackerrank">
+            <div class="profile-card-left">
+              <div class="profile-platform-logo platform-hackerrank"><i class="fa-brands fa-hackerrank"></i></div>
+              <div class="profile-detail-meta">
+                <h4 class="profile-meta-title">HackerRank</h4>
+                <p class="profile-meta-stats">5★ Gold in Problem Solving & C++ Development</p>
+              </div>
+            </div>
+            <div class="profile-card-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/Devalatha1607" target="_blank" rel="noopener noreferrer" class="glass-card coding-profile-card" id="profile-github">
+            <div class="profile-card-left">
+              <div class="profile-platform-logo platform-github"><i class="fa-brands fa-github"></i></div>
+              <div class="profile-detail-meta">
+                <h4 class="profile-meta-title">GitHub</h4>
+                <p class="profile-meta-stats">Commit rate: Consistent daily push, 12 repositories, 100+ contributions</p>
+              </div>
+            </div>
+            <div class="profile-card-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+          </a>
+        </div>
+
+        <!-- Premium simulated GitHub Contribution Grid -->
+        <div class="glass-card github-grid-card reveal" id="github-grid-card">
+          <div class="github-card-header">
+            <div class="github-title">
+              <span class="github-title-dot"></span>
+              Engineering Activity Log
+            </div>
+            <span class="github-commits-count">146 commits in the past year</span>
+          </div>
+          
+          <div class="github-grid-visual" aria-hidden="true">
+            <!-- Representing 7 rows (days) and columns of weeks -->
+            <div class="github-grid-row">
+              <div class="github-cell"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div><div class="github-cell lvl-2"></div>
+              <div class="github-cell"></div><div class="github-cell lvl-3"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div>
+              <div class="github-cell lvl-4"></div><div class="github-cell"></div><div class="github-cell lvl-2"></div><div class="github-cell lvl-1"></div>
+              <div class="github-cell"></div><div class="github-cell lvl-3"></div><div class="github-cell"></div><div class="github-cell lvl-2"></div>
+            </div>
+            <div class="github-grid-row">
+              <div class="github-cell lvl-2"></div><div class="github-cell"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div>
+              <div class="github-cell lvl-3"></div><div class="github-cell lvl-2"></div><div class="github-cell"></div><div class="github-cell lvl-1"></div>
+              <div class="github-cell lvl-2"></div><div class="github-cell lvl-4"></div><div class="github-cell"></div><div class="github-cell lvl-3"></div>
+              <div class="github-cell lvl-1"></div><div class="github-cell"></div><div class="github-cell lvl-2"></div><div class="github-cell lvl-1"></div>
+            </div>
+            <div class="github-grid-row">
+              <div class="github-cell"></div><div class="github-cell lvl-3"></div><div class="github-cell"></div><div class="github-cell lvl-2"></div>
+              <div class="github-cell"></div><div class="github-cell lvl-1"></div><div class="github-cell lvl-4"></div><div class="github-cell"></div>
+              <div class="github-cell lvl-1"></div><div class="github-cell"></div><div class="github-cell lvl-3"></div><div class="github-cell lvl-2"></div>
+              <div class="github-cell"></div><div class="github-cell lvl-2"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div>
+            </div>
+            <div class="github-grid-row">
+              <div class="github-cell lvl-1"></div><div class="github-cell"></div><div class="github-cell lvl-3"></div><div class="github-cell lvl-2"></div>
+              <div class="github-cell"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div><div class="github-cell lvl-3"></div>
+              <div class="github-cell lvl-2"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div><div class="github-cell lvl-4"></div>
+              <div class="github-cell lvl-2"></div><div class="github-cell"></div><div class="github-cell lvl-1"></div><div class="github-cell lvl-3"></div>
+            </div>
+            <div class="github-grid-row">
+              <div class="github-cell"></div><div class="github-cell lvl-2"></div><div class="github-cell"></div><div class="github-cell lvl-4"></div>
+              <div class="github-cell lvl-1"></div><div class="github-cell"></div><div class="github-cell lvl-3"></div><div class="github-cell lvl-2"></div>
+              <div class="github-cell"></div><div class="github-cell lvl-2"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div>
+              <div class="github-cell lvl-3"></div><div class="github-cell lvl-2"></div><div class="github-cell"></div><div class="github-cell lvl-1"></div>
+            </div>
+            <div class="github-grid-row">
+              <div class="github-cell lvl-3"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div><div class="github-cell lvl-2"></div>
+              <div class="github-cell"></div><div class="github-cell lvl-3"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div>
+              <div class="github-cell lvl-4"></div><div class="github-cell"></div><div class="github-cell lvl-2"></div><div class="github-cell lvl-1"></div>
+              <div class="github-cell"></div><div class="github-cell lvl-3"></div><div class="github-cell"></div><div class="github-cell lvl-2"></div>
+            </div>
+            <div class="github-grid-row">
+              <div class="github-cell"></div><div class="github-cell lvl-2"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div>
+              <div class="github-cell lvl-3"></div><div class="github-cell"></div><div class="github-cell lvl-2"></div><div class="github-cell lvl-4"></div>
+              <div class="github-cell"></div><div class="github-cell lvl-3"></div><div class="github-cell lvl-1"></div><div class="github-cell"></div>
+              <div class="github-cell lvl-2"></div><div class="github-cell"></div><div class="github-cell lvl-1"></div><div class="github-cell lvl-3"></div>
+            </div>
+          </div>
+          
+          <div class="github-grid-legend">
+            <span>Learn more about my updates</span>
+            <div class="github-legend-scale">
+              <span>Less</span>
+              <div class="github-cell"></div>
+              <div class="github-cell lvl-1"></div>
+              <div class="github-cell lvl-2"></div>
+              <div class="github-cell lvl-3"></div>
+              <div class="github-cell lvl-4"></div>
+              <span>More</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Projects Showcase -->
+    <section class="section" id="projects">
+      <div class="section-title-wrapper reveal">
+        <span class="section-badge">Case Studies</span>
+        <h2 class="section-title">Projects <span>Showcase</span></h2>
+        <p class="section-subtitle">High-fidelity engineering systems linking hardware logic with complex software frameworks.</p>
+      </div>
+
+      <!-- Filters Row -->
+      <div class="projects-filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All Disciplines</button>
+        <button class="filter-btn" data-filter="embedded">IoT & Embedded</button>
+        <button class="filter-btn" data-filter="web">Web Technologies</button>
+        <button class="filter-btn" data-filter="ai">AI & Analytics</button>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="projects-grid">
+        
+        <!-- Project 1 -->
+        <div class="glass-card project-card project-card-item reveal" data-category="embedded" id="project-card-iot">
+          <div class="project-image-box">
+            <img src="assets/project_iot_hub.png" alt="SmartIoT-Home Hub dashboard display">
+          </div>
+          <div class="project-card-details">
+            <div class="project-card-header">
+              <h3 class="project-card-title">SmartIoT-Home Hub</h3>
+              <span class="project-card-tag">IoT & Systems</span>
+            </div>
+            <p class="project-desc-block">
+              <strong>Problem Solved:</strong> High latency and power consumption in traditional smart appliance network structures.
+            </p>
+            <ul class="project-achieve-list">
+              <li>Engineered a centralized gateway firmware deployed on ESP32 microcontrollers.</li>
+              <li>Integrated responsive real-time WebSockets to coordinate 8 separate sensor nodes.</li>
+              <li>Reduced peak data transfer latency by 40% using custom data transmission layers.</li>
+            </ul>
+            <div class="project-tech-stack">
+              <span class="tech-tag">ESP32</span>
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">WebSockets</span>
+              <span class="tech-tag">Node.js</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="https://github.com/Devalatha1607" target="_blank" rel="noopener noreferrer" class="project-action-link"><i class="fa-brands fa-github"></i> Repository</a>
+              <a href="#" class="project-action-link live-btn" data-project="iot-hub"><i class="fa-solid fa-circle-play"></i> Interactive Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="glass-card project-card project-card-item reveal" data-category="web" id="project-card-algo">
+          <div class="project-image-box">
+            <img src="assets/project_algo_vis.png" alt="Interactive algorithm execution display">
+          </div>
+          <div class="project-card-details">
+            <div class="project-card-header">
+              <h3 class="project-card-title">AlgoVis - DSA Visualizer</h3>
+              <span class="project-card-tag">Computer Science</span>
+            </div>
+            <p class="project-desc-block">
+              <strong>Problem Solved:</strong> Cognitive hurdles in understanding complex graphical search and array sorting behaviors.
+            </p>
+            <ul class="project-achieve-list">
+              <li>Designed and built an interactive step-by-step sorting and graph logic visualizer.</li>
+              <li>Implemented Dijkstra's, BFS, DFS, and QuickSort animations in HTML5 Canvas.</li>
+              <li>Utilized by over 100 peers to clarify data structures concepts.</li>
+            </ul>
+            <div class="project-tech-stack">
+              <span class="tech-tag">ES6 JavaScript</span>
+              <span class="tech-tag">Canvas API</span>
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3 Grid</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="https://github.com/Devalatha1607" target="_blank" rel="noopener noreferrer" class="project-action-link"><i class="fa-brands fa-github"></i> Repository</a>
+              <a href="#" class="project-action-link live-btn" data-project="algo-vis"><i class="fa-solid fa-circle-play"></i> Interactive Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="glass-card project-card project-card-item reveal" data-category="embedded" id="project-card-electro">
+          <div class="project-image-box">
+            <img src="assets/project_electro_sim.png" alt="Oscilloscope waveform trace UI display">
+          </div>
+          <div class="project-card-details">
+            <div class="project-card-header">
+              <h3 class="project-card-title">ElectroSim Simulator</h3>
+              <span class="project-card-tag">Electronics</span>
+            </div>
+            <p class="project-desc-block">
+              <strong>Problem Solved:</strong> Difficulty simulating circuit responses on low-spec hardware without desktop software.
+            </p>
+            <ul class="project-achieve-list">
+              <li>Built an interactive, web-based RLC circuit simulator.</li>
+              <li>Developed mathematical signal oscillators using JavaScript.</li>
+              <li>Displays real-time sinusoids and phase alignments dynamically.</li>
+            </ul>
+            <div class="project-tech-stack">
+              <span class="tech-tag">WebAssembly</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">SVG Graphic</span>
+              <span class="tech-tag">ES6</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="https://github.com/Devalatha1607" target="_blank" rel="noopener noreferrer" class="project-action-link"><i class="fa-brands fa-github"></i> Repository</a>
+              <a href="#" class="project-action-link live-btn" data-project="electro-sim"><i class="fa-solid fa-circle-play"></i> Interactive Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="glass-card project-card project-card-item reveal" data-category="ai" id="project-card-neuro">
+          <div class="project-image-box">
+            <img src="assets/project_ai_predict.png" alt="AI neuron flow connections visual">
+          </div>
+          <div class="project-card-details">
+            <div class="project-card-header">
+              <h3 class="project-card-title">NeuroPredict AI Edge</h3>
+              <span class="project-card-tag">AI & Data</span>
+            </div>
+            <p class="project-desc-block">
+              <strong>Problem Solved:</strong> Late detection of mechanical anomalies in manufacturing hardware sensors.
+            </p>
+            <ul class="project-achieve-list">
+              <li>Built a predictive maintenance classifier utilizing Scikit-Learn libraries.</li>
+              <li>Achieved a 94.2% accuracy score detecting motor failures on test sets.</li>
+              <li>Optimized features to allow lightweight inference directly on edge processors.</li>
+            </ul>
+            <div class="project-tech-stack">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Scikit-Learn</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">Edge Analytics</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="https://github.com/Devalatha1607" target="_blank" rel="noopener noreferrer" class="project-action-link"><i class="fa-brands fa-github"></i> Repository</a>
+              <a href="#" class="project-action-link live-btn" data-project="neuro-predict"><i class="fa-solid fa-circle-play"></i> Interactive Demo</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 6: Certifications Wall -->
+    <section class="section" id="certs">
+      <div class="section-title-wrapper reveal">
+        <span class="section-badge">Credentials</span>
+        <h2 class="section-title">Certifications <span>Wall</span></h2>
+        <p class="section-subtitle">Verified technical milestones proving ongoing study and competence across core topics.</p>
+      </div>
+
+      <div class="certs-grid">
+        <!-- Cert 1: Infosys Seaborn -->
+        <div class="glass-card cert-card reveal" id="cert-card-infosys" data-cert="assets/cert_infosys_seaborn.png" style="cursor: pointer;">
+          <div class="cert-icon-container" style="color: var(--secondary-accent);"><i class="fa-solid fa-award"></i></div>
+          <h3 class="cert-title">Python for Data Science: Seaborn</h3>
+          <p class="cert-issuer">Infosys Springboard</p>
+          <span class="cert-badge-tag">Data Visualization</span>
+          <span style="font-size: 0.75rem; color: var(--secondary-accent); margin-top: 10px; display: inline-flex; align-items: center; gap: 5px;"><i class="fa-solid fa-expand"></i> View Certificate</span>
+        </div>
+
+        <!-- Cert 2: ISTE Ramanujan Math -->
+        <div class="glass-card cert-card reveal" id="cert-card-iste" data-cert="assets/cert_iste_math.png" style="cursor: pointer;">
+          <div class="cert-icon-container" style="color: var(--secondary-accent);"><i class="fa-solid fa-award"></i></div>
+          <h3 class="cert-title">Srinivasa Ramanujan Mathematical Competition</h3>
+          <p class="cert-issuer">ISTE Tamilnadu Section</p>
+          <span class="cert-badge-tag">Mathematics Competition</span>
+          <span style="font-size: 0.75rem; color: var(--secondary-accent); margin-top: 10px; display: inline-flex; align-items: center; gap: 5px;"><i class="fa-solid fa-expand"></i> View Certificate</span>
+        </div>
+
+        <!-- Cert 3 -->
+        <div class="glass-card cert-card reveal" id="cert-card-digital">
+          <div class="cert-icon-container"><i class="fa-solid fa-award"></i></div>
+          <h3 class="cert-title">Digital 101</h3>
+          <p class="cert-issuer">TCS iON Academics</p>
+          <span class="cert-badge-tag">IT Foundations</span>
+        </div>
+
+        <!-- Cert 4 -->
+        <div class="glass-card cert-card reveal" id="cert-card-datavis">
+          <div class="cert-icon-container"><i class="fa-solid fa-award"></i></div>
+          <h3 class="cert-title">Data Visualization and Processing</h3>
+          <p class="cert-issuer">TCS iON Academics</p>
+          <span class="cert-badge-tag">Data Analytics</span>
+        </div>
+
+        <!-- Cert 5 -->
+        <div class="glass-card cert-card reveal" id="cert-card-digitalapp">
+          <div class="cert-icon-container"><i class="fa-solid fa-award"></i></div>
+          <h3 class="cert-title">Digital Application Fundamentals</h3>
+          <p class="cert-issuer">TCS iON Academics</p>
+          <span class="cert-badge-tag">Applications</span>
+        </div>
+
+        <!-- Cert 6 -->
+        <div class="glass-card cert-card reveal" id="cert-card-nptel">
+          <div class="cert-icon-container"><i class="fa-solid fa-award"></i></div>
+          <h3 class="cert-title">NPTEL Design Thinking: A Primer</h3>
+          <p class="cert-issuer">NPTEL / IIT Madras</p>
+          <span class="cert-badge-tag">Design Methodology</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Academic Excellence -->
+    <section class="section" id="academics">
+      <div class="section-title-wrapper reveal">
+        <span class="section-badge">Alma Mater</span>
+        <h2 class="section-title">Academic <span>Excellence</span></h2>
+        <p class="section-subtitle">Tracking theoretical fundamentals and classroom performance at a premier engineering college.</p>
+      </div>
+
+      <div class="glass-card academic-card reveal" id="academic-excellence-card">
+        <div class="academic-text-content">
+          <div class="academic-logo-box">
+            <div class="academic-ins-icon">S</div>
+            <div class="academic-ins-details">
+              <h3>Sona College of Technology</h3>
+              <p>Anna University Affiliate | Salem, Tamil Nadu</p>
+            </div>
+          </div>
+          <p>
+            Pursuing a <strong>B.E. in Electronics and Computer Engineering</strong> (Class of 2028). 
+            Sona College of Technology is recognized for its comprehensive curriculum that equips students to meet modern industry demands.
+          </p>
+          <p>
+            <strong>Core Focus Areas:</strong> Microcontrollers & Embedded Systems, High-Level Data Structures, Database Architecture, Computer Networks, VLSI Circuit Logic, and Advanced Algorithms.
+          </p>
+        </div>
+        
+        <div class="academic-score-callout" id="cgpa-spotlight">
+          <div class="score-num">8.43</div>
+          <div class="score-label">Current CGPA</div>
+          <span class="score-badge">First Class Exemplary Track</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Achievement Dashboard -->
+    <section class="section" id="achievements">
+      <div class="section-title-wrapper reveal">
+        <span class="section-badge">Metrics</span>
+        <h2 class="section-title">Performance <span>Dashboard</span></h2>
+        <p class="section-subtitle">Real-time statistics demonstrating coding consistency, learning goals, and design achievements.</p>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="glass-card dashboard-card reveal" id="dash-card-certs">
+          <div class="dash-icon"><i class="fa-solid fa-medal"></i></div>
+          <div class="dash-count" data-target="6" data-suffix="+">0</div>
+          <div class="dash-label">Certifications</div>
+        </div>
+
+        <div class="glass-card dashboard-card reveal" id="dash-card-problems">
+          <div class="dash-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="dash-count" data-target="350" data-suffix="+">0</div>
+          <div class="dash-label">Coding Problems</div>
+        </div>
+
+        <div class="glass-card dashboard-card reveal" id="dash-card-projects">
+          <div class="dash-icon"><i class="fa-solid fa-diagram-project"></i></div>
+          <div class="dash-count" data-target="6" data-suffix="+">0</div>
+          <div class="dash-label">Projects Built</div>
+        </div>
+
+        <div class="glass-card dashboard-card reveal" id="dash-card-skills">
+          <div class="dash-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <div class="dash-count" data-target="15" data-suffix="+">0</div>
+          <div class="dash-label">Core Skills</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Contact Section -->
+    <section class="section" id="contact">
+      <div class="section-title-wrapper reveal">
+        <span class="section-badge">Inquiries</span>
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <p class="section-subtitle">Let's connect! Reach out to discuss career opportunities, technical projects, or collaborations.</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="glass-card contact-info-card reveal" id="contact-details-card">
+          <div>
+            <h3 class="contact-info-title">Contact Channels</h3>
+            <p class="contact-info-desc">Feel free to message me through email or check out my competitive programming and developer profiles.</p>
+            
+            <div class="contact-details-list">
+              <!-- Email -->
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon"><i class="fa-regular fa-envelope"></i></div>
+                <div class="contact-detail-meta">
+                  <p>Email Me</p>
+                  <p><a href="mailto:devalatha16@gmail.com">devalatha16@gmail.com</a></p>
+                </div>
+              </div>
+              <!-- Location -->
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="contact-detail-meta">
+                  <p>Current Station</p>
+                  <p>Salem, Tamil Nadu, India</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials-row">
+            <a href="https://github.com/Devalatha1607" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://leetcode.com/u/Devalatha_P/" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="LeetCode"><i class="fa-solid fa-code-merge"></i></a>
+            <a href="https://www.hackerrank.com/profile/devalatha16" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="HackerRank"><i class="fa-brands fa-hackerrank"></i></a>
+          </div>
+        </div>
+
+        <!-- Glassmorphic Form Card -->
+        <div class="glass-card contact-form-card reveal" id="contact-form-card">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <input type="text" id="contact-name" class="form-input" placeholder=" " required>
+              <label for="contact-name" class="form-label">Full Name</label>
+            </div>
+            
+            <div class="form-group">
+              <input type="email" id="contact-email" class="form-input" placeholder=" " required>
+              <label for="contact-email" class="form-label">Email Coordinates</label>
+            </div>
+
+            <div class="form-group">
+              <input type="text" id="contact-subject" class="form-input" placeholder=" " required>
+              <label for="contact-subject" class="form-label">Subject</label>
+            </div>
+
+            <div class="form-group">
+              <textarea id="contact-message" class="form-textarea" placeholder=" " required></textarea>
+              <label for="contact-message" class="form-label">Message Content</label>
+            </div>
+
+            <button type="submit" class="submit-btn" id="btn-submit-form">
+              Transmit Message <i class="fa-regular fa-paper-plane"></i>
+            </button>
+          </form>
+          
+          <div class="form-notification" id="form-notification"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 10: Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        DEVALATHA<span>.P</span>
+      </div>
+      <div class="footer-statement">
+        "Learning. Building. Innovating."
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 DEVALATHA P. Built with Premium Standards.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fixed Back to Top Button -->
+  <button class="back-to-top-btn" id="back-to-top" aria-label="Scroll Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="project-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+    <div class="glass-card modal-content-card" style="max-width: 900px; text-align: center;">
+      <button class="modal-close-btn" id="cert-modal-close" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 class="modal-title" id="cert-modal-title" style="margin-bottom: 15px;">Credential Verification</h3>
+      <div style="width: 100%; overflow: hidden; border-radius: var(--border-radius-sm); border: 1px solid var(--border-glass); background-color: #030303; display: flex; justify-content: center; align-items: center; padding: 10px;">
+        <img id="cert-modal-img" src="" alt="Certificate Copy" style="max-width: 100%; max-height: 70vh; object-fit: contain;">
+      </div>
+      <p style="margin-top: 15px; font-size: 0.9rem; color: var(--text-secondary);" id="cert-modal-desc">Official verification of DEVALATHA P's engineering credentials.</p>
+    </div>
+  </div>
+
+  <!-- Interactive Project Micro-Demo Modal Mockup Overlay -->
+  <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="glass-card modal-content-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 class="modal-title" id="modal-title">Simulated Prototype</h3>
+      <div class="modal-demo-viewport" id="demo-viewport">
+        <!-- Interactive content injected by main.js -->
+      </div>
+      <div class="modal-text-content">
+        <p id="modal-desc">This high-fidelity micro-demo allows you to interact directly with the core engineering mechanics of this project right in your browser.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+</body>
+</html>

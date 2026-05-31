@@ -1,0 +1,8 @@
+# IDE Config
+argv.json
+extensions/
+
+# Logs and system generated files
+*.log
+.DS_Store
+Thumbs.db
